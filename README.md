@@ -82,8 +82,8 @@ email-agent/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/yourusername/email-agent.git
-cd email-agent
+git clone [https://github.com/abhaydv77/multi-agent-email-system.git]
+cd multi-agent-email-system
 ```
 
 ### 2. Install dependencies
